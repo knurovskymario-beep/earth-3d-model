@@ -1,0 +1,4 @@
+git add .
+git commit -m "Add 3D Earth model"
+git remote add origin https://github.com/tvoje-meno/earth-3d-model.git
+git push -u origin main
